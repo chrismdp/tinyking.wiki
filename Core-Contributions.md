@@ -2,5 +2,7 @@ This is where we keep track of hours for all core contributions to the game.
 
 | Who | Date | Hours | Notes
 | --- | ---  | ---   | ---
-| @chrismdp | 12 Jul 2020 | 2 | Basic setup
+| @chrismdp | 12 Jul 2020 | 2 | 
+| @chrismdp | 15 Jul 2020 | 1 | 
+| @chrismdp | 17 Jul 2020 | 3 | 
 
