@@ -8,3 +8,4 @@ This is where we keep track of hours for all core contributions to the game.
 | @chrismdp | 18 Jul 2020 | 3 |
 | @chrismdp | 19 Jul 2020 | 3 |
 | @chrismdp | 20 Jul 2020 | 2 |
+| @chrismdp | 21 Jul 2020 | 2 |
