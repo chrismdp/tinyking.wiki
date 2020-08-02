@@ -13,3 +13,6 @@ This is where we keep track of hours for all core contributions to the game.
 | @chrismdp | 24 Jul 2020 | 6 | draggable info
 | @chrismdp | 25 Jul 2020 | 1 |
 | @chrismdp | 26 Jul 2020 | 2 |
+| @chrismdp | 30 Jul 2020 | 1 |
+| @chrismdp | 01 Aug 2020 | 1 |
+| @chrismdp | 02 Aug 2020 | 1 |
