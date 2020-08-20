@@ -27,3 +27,4 @@ This is where we keep track of hours for all core contributions to the game.
 | @chrismdp | 16 Aug 2020 | 3 | removed redux
 | @chrismdp | 18 Aug 2020 | 1 |
 | @chrismdp | 19 Aug 2020 | 1 |
+| @chrismdp | 19 Aug 2020 | 4 | end turn rules + more gameplay effects
